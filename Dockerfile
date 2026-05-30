@@ -13,9 +13,10 @@ ENV PKP_CONF=/var/www/html/config.inc.php \
     CAPROVER_OJS_PRIVATE_DIR=/var/www/files \
     CAPROVER_OJS_PUBLIC_DIR=/var/www/html/public \
     CAPROVER_OJS_CACHE_DIR=/var/www/html/cache \
-    CAPROVER_FORCE_SSL=On
+    CAPROVER_FORCE_SSL=Off
 
 COPY caprover-ojs-start.sh /usr/local/bin/caprover-ojs-start
+COPY caprover-proxy.conf /etc/apache2/conf-enabled/caprover-proxy.conf
 
 RUN chmod +x /usr/local/bin/caprover-ojs-start \
     && mkdir -p /var/www/files /var/www/html/public /var/www/html/cache \

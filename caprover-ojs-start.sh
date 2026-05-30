@@ -40,6 +40,7 @@ fi
 set_ini_value files_dir "$PRIVATE_DIR"
 set_ini_value public_files_dir public
 set_ini_value restful_urls On
-set_ini_value force_ssl "${CAPROVER_FORCE_SSL:-On}"
+set_ini_value trust_x_forwarded_for On
+set_ini_value force_ssl "${CAPROVER_FORCE_SSL:-Off}"
 
 exec /usr/local/bin/pkp-start
